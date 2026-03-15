@@ -1,0 +1,156 @@
+<html> 
+<head> 
+</head> 
+
+<body style ="background-color : black"> 
+<marquee behavior ="slide"><h1><font color ="white"> DWH , DATA MINING </font></h1></marquee><br> 
+<h2> 
+<nav> 
+<font color ="white"><a href="C:\Users\Admin\Downloads\daikin.html#general"> GENERAL -INFO. </a></font>| 
+<font color ="white"><a href="C:\Users\Admin\Downloads\daikin.html#dwh"> dwh  </a></font>| 
+<font color ="white"><a href="C:\Users\Admin\Downloads\daikin.html#olap"> OLAP </a></font>| 
+<font color ="white"><a href="C:\Users\Admin\Downloads\daikin.html#others"> OTHERS </a></font>|
+<font color ="white"><a href="C:\Users\Admin\Downloads\daikin.html#datamining"> DATA MINING  </a></font>| 
+</nav></h2> 
+<br> 
+<section id="general" style ="background-color : LightGreen">
+<ul type ="square"> 
+<li>  
+	Spatial databases and text databases --- spatial databases are derived from geospatial consortium and used to draw 3d geometric shapes,<br> 
+ add onto or modify existing 3d geometric shapes, observer re and endowed with 3d spatial indexes as hh code and z order . text databases are available in word<br> 
+ documents and text files and respond to Ad Hoc queries </li> 
+<li> 
+	While data mining deals with off line structured text & numeric data where patterns matched , web mining deals with online unstructured and semi structured text and numeric data where no pattern matching . web usage<br> 
+ mining where web data stored in web logs , web content mining that deals with semi structured hyper links of www and web structure mining that deals with page layout<br> 
+ of www. Challenges in web mining --- data segmentation </li> 
+<li> 
+	Where the data has outliers decision tree induction  is used and binary trees are pruned to offset this kind of data in pre or post pruning ,<br> 
+ where in post pruned trees are a reliable example . a separate set of tuples cannot be used to evaluate pruning as does not deal with training samples<br> 
+ and does not include overfitted data . outliers analysis includes clustering , regression and clustering is preferred than regression </li></ul> 
+<br> 
+</section> 
+
+<br><br> 
+
+
+<section id ="dwh" style ="background-color :white"> 
+	Dwh performs only query + analysis , dwh is essentially subject oriented – non volatile – integrated – time variant --- historical data ,<br> 
+ advocates BI  and data mining algorithms , diff . between a dwh and OLTP : <br><br> 
+<table width="60%" border="2"> 
+<thead> 
+<tr><th>
+DWH </th><th>	OLTP </th></tr></thead> 
+
+<tbody> 
+<tr><td> 
+
+Query + analysis </td><td> 	Transactions </td></tr> 
+
+<tr><td> 
+De normalized tables </td><td>	Normalized tables</td></tr> 
+
+
+<tr><td> 
+Historical data </td><td>	Transient data </td></tr> 
+
+
+<tr><td>
+BI </td><td>	Transactions </td></tr> 
+
+<tr><td> 
+Slice + dice data </td><td>	Unlike</td></tr> 
+
+
+<tr><td>  
+Roll up data , drill down </td><td> 	Unlike</td></tr> 
+
+
+<tr><td>  
+Real time , federated , distributed </td><td> 	Data marts</td></tr> 
+
+
+<tr><td> 
+e.gs Erwin ,cognos etc </td><td> 	e.gs data marts etc</td></tr> 
+
+
+<tr><td>  
+OLAP  based on dwh perform faster data indexing </td><td> 	Unlike </td></tr></tbody> 
+</table> 
+
+<br> 
+
+Dwh has a 3 tier layered architecture that has following layers : bottom layer has centralized RDBMS  servers & MD DBMS <br> 
+ that have parallel processing , improved scalability <br> 
+Middle layer has OLAP   servers <br> 
+Top layer has users programs that interact with OLAP  servers <br><br> 
+<a target="_blank" href="https://www.scaler.com/topics/architecture-of-data-warehouse/"><img src="https://scaler.com/topics/images/architecture-of-data-warehoue-image-data-warehouse.webp" alt="g" width="350" height="350"></a> 
+<br><br> 
+
+</section> 
+<br><br> 
+
+<section id ="olap" style ="background-color :LightBlue"> 
+OLAP or online analytical processing performs only query and analysis ----- performs faster indexing to precomputed summarized data --- de normalized tables<br> 
+ ---- historical data ---- operational intelligence ---- slice and dice data or perform projection operations on dimensions of data cubes<br> 
+ ---- roll up data , drill down, OLAP servers can be ROLAP , MOLAP etc , ROLAP more scalable and less flexible than MOLAP ---- OLAP  examples include Erwin, cognos ,<br> 
+ power builder , informatica ----- OLAP in conformance of FASMI principles <br><br> 
+	OLAP servers consists of ROLAP , MOLAP , HOLAP . ROLAP more scalable and less flexible than MOLAP . MOLAP where if nos of dimensions of data cubes > 3 are poly cubes and storage in array multi dimensional storage search engines . MOLAP less scalable and more flexible than ROLAP . HOLAP includes higher scalability of ROLAP + higher flexibility of MOLAP servers <br> 
+<br>
+
+<a target="_blank" href="https://www.shikhadeep.com.np/2021/12/olap-architecture.html"><img src="https://blogger.googleusercontent.com/img/a/AVvXsEhkUhDDVvyTvwhMkuRpZ18U4wvSdRB36AiMesnM8N4SR-OlnZ1rprTgVR22g5DMPlpt1kqV8WClL6redOOx-Ts6zUPqKjmrzSrsssb1ILVQq_tidr2rg40-15Z0m50JtcmA68jY6nj8ITu-gLk793HDar3grjMiUoyKGIf2d4otzU25eMVFjSFFNCVY=s16000" alt ="f" width="350" height ="350"></a> 
+
+<br></section> 
+<br><br><br> 
+<section id ="others" style ="background-color : green"> 
+<font color ="white"> 
+	Classification accuracy is determined as ratio of correct nos of test cases to sum of all test cases. We can also define accuracy as ratio of true positives to the sum of true positives , true negatives , false positives and false negatives .training set is subset that trains a existing model , test set is subset that tests a trained model.precision = true ;positives / true positives + false positives ; sensitivity = true positives / true positives + false negatives ; f1 score = precision x sensitivity / 1 + precision + sensitivity <br><br> 
+	Types of attributes <br></font>  
+<table width ="60%" border="2" bgcolor ="white" > 
+<thead> 
+<tr><th> 
+Nominal attributes </th><th>	Ordinal attributes</th><th>  	Interval attributes</th><th> 	Ratio attributes</th></tr></thead> 
+
+<tbody> 
+<tr><td>  
+
+Data order is not imp though imp is diference in data intervals e.gs blood collection units </td> 
+<td> 	Data order is imp though not imp is difference in data intervals e.gs socio economic status </td> 
+<td>	Imp is data order + diference in data intervals </td> 
+<td> 	Imp is data order , difference in data intervals and a 0.0 where 0.0 =none or no data e.gs enzymes , concentrations , temperatures in kelvin </td></tr> 
+</tbody> 
+</table> 
+<br>
+<font color ="white"> 	Query and update driven --- query driven --- work on heterogeneous databases and use wrappers and mediators placed herein , more costly and less scalable . update driven --- work on heterogeneous databases , instead of wrappers or mediators , herein data is stored in separate warehouses prior to processing , less costly , more scalable <br><br> 
+<br> 
+	Data discretization deals with a continuous range of attributes in splitting or merging or concept hierarchy that generates a hierarchy of attributes , finds use in dimensional data reduction , data granularity levels etc </font> 
+<br></section> 
+<br> 
+<section id ="datamining" style ="background-color :white"> 
+a)	Data characterization --- deals with target attributes of a data sample or population <br> 
+b)	Data discrimination ---- deals with target attributes of a data sample against contrary data <br> 
+c)	Association rule mining --- finds frequent patterns  + correlated data and uses support endowed with a support count ,<br> 
+ confidence where antecedent follows consequent and generic measure lift that finds rule interestingness . 0 <lift <1. All strong association rules are not <br> 
+interesting and correlation does not imply causation.Apriori property states that mean of sum of sequential patterns < sequential subpatterns <br> 
+.Apriori algorithm uses join + prune , where in “join”, links each of k +1 items from k – data to itself , thereafter In “prune”, iterates in k no of passes <br> 
+
+d)	Classification --- deals with discrete unordered data and causes grouping of similar data ,unlike eager classification , <br> 
+lazy classification  = unsupervised learning where target attributes / end result not explicit.unlike eager classifiers lazy classifiers deal with complex data .<br> 
+e.gs of eager classifiers ---- decision trees e.gs of lazy classifiers --- clustering , CBR <br> 
+e)	Regression --- based on examples of past . linear regression finds a st line between 1 predictor and 1 response variable , non linear regression <br> 
+finds a quadratic equation between 2 or more predictor and 1 response variables <br> 
+f)	Clustering --- a hierarchical data decomposition  , can be agglomerative or divisive or k – nearest neighbor classification that work on only labeled data <br> 
+g)	Outliers analysis --- clustering preferred than regression <br> 
+<br> 
+</section> 
+<br></body> 
+</html> 
+ 
+
+
+ 
+
+
+
+
+
+ 
